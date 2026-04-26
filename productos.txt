@@ -1,7 +1,0 @@
-1;Laptop Lenovo;3200000.0
-2;Mouse Logitech;65000.0
-3;Teclado Redragon;180000.0
-4;Monitor Samsung;850000.0
-5;Disco SSD;420000.0
-6;Memoria RAM;310000.0
-7;Impresora HP;780000.0
